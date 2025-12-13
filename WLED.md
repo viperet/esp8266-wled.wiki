@@ -1,5 +1,6 @@
 # Підключення до WiFi 
 
+https://youtube.com/shorts/OJSCpVypWCY
 
 # Додаток WLED для iPhone/Android
 
